@@ -1,0 +1,16 @@
+{
+  "Name": "AzureVMManagerCustomRole",
+  "IsCustom": true,
+  "Description": "Custom role with minimal permissions to manage VMs via az CLI",
+  "Actions": [
+    "Microsoft.Compute/virtualMachines/read",
+    "Microsoft.Compute/virtualMachines/start/action",
+    "Microsoft.Compute/virtualMachines/restart/action",
+    "Microsoft.Compute/virtualMachines/deallocate/action",
+    "Microsoft.Compute/virtualMachines/delete",
+    "Microsoft.Network/publicIPAddresses/read",
+    "Microsoft.Network/networkInterfaces/read"
+  ],
+  "NotActions": [],
+  "AssignableScopes": ["/subscriptions/{subscriptionId}"]
+}
